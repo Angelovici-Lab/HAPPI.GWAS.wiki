@@ -1,10 +1,3 @@
-# HAPPI GWAS
-
-<!-- badges: start -->
-<!-- badges: end -->
-
-HAPPI GWAS is a genome-wide association study (GWAS) tool written in R.
-
 ## Installation
 
 You can install the HAPPI.GWAS from [Github](https://github.com/Angelovici-Lab/HAPPI.GWAS) with:
