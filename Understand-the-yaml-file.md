@@ -78,9 +78,37 @@ output: ../output/demo_output_GLM
 
 ### Raw Data
 
-If users plan to use best linear unbiased prediction (BLUP) or best linear unbiased estimation (BLUE) to generate dataset by specifying generateBLUP or generateBLUE argument in the command, they have to fill in this section. First, they have to fill in the path of their raw data 
+If users plan to use best linear unbiased prediction (BLUP) or best linear unbiased estimation (BLUE) to generate dataset, they have to fill in this section. First, they have to fill in the path of their raw data to _raw_data_. After that, they have to fill in the variable column index numbers to the _by_column_. Next, they have to fill in the index number of the starting trait column to _start_column_. If the _generateBLUP_ argument is used, column 1 will be considered a random effect. Conversely, if the _generateBLUE_ argument is used, column 1 will be considered a fixed effect. The rest of the columns in _by_column_ are always random effect regardless _generateBLUP_ argument or _generateBLUE_ argument is used.
+
+##### Raw Data Section Example 1:
+
+```{r}
+#######################################################################
+## Raw Data
+#######################################################################
+raw_data: /path/to/raw_data.txt
+by_column:
+- 1
+- 2
+start_column: 3
+```
+
+##### Raw Data Section Example 2:
+
+```{r}
+#######################################################################
+## Raw Data
+#######################################################################
+raw_data: /path/to/raw_data.txt
+by_column:
+- 1
+- 2
+- 3
+- 4
+start_column: 5
+```
 
 ### BLUP or BLUE
 
-dsafds
+
 
