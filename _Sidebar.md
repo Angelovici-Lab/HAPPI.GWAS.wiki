@@ -2,6 +2,6 @@
 ### [Description](Home)
 
 # Getting Started
-[Installation](Installation)    
+[Installation](Getting-Started)    
 [Usage](Usage)   
 [Example](Example)   
