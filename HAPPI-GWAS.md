@@ -1,7 +1,4 @@
-# HAPPI GWAS
-
-<!-- badges: start -->
-<!-- badges: end -->
+## Description
 
 HAPPI GWAS is a genome-wide association study (GWAS) tool written in R.
 
