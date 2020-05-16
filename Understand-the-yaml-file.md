@@ -118,9 +118,9 @@ In this section, values of _GAPIT_kinship_matrix, GAPIT_covariates, GAPIT_hapmap
 
 The value of _GAPIT_model_ is passed into GAPIT3 directly as well. The only different is users do not need to specify a file path here; instead, they need to choose a model from the list by un-commenting the model they want and leave the rest of the models commented. 
 
-_GAPIT_p_value_threshold_ and _GAPIT_p_value_fdr_threshold_ can filter significant SNPs based on FDR or P-value. A user-defined P-value threshold can be added at _GAPIT_p_value_threshold_ while _GAPIT_p_value_fdr_threshold_ is left blank. If a FDR cutoff is desired, a user-defined FDR threshold can be added at _GAPIT_p_value_fdr_threshold_ while _GAPIT_p_value_threshold_ is left blank. To filter by a Bonferroni cutoff, simply take the desired P-value threshold and divide it by the total number of SNPs. Put this calculated number (Bonferroni corrected P-value threshold) under _GAPIT_p_value_threshold_.   
-   
-   
+_GAPIT_p_value_threshold_ and _GAPIT_p_value_fdr_threshold_ can filter significant SNPs based on FDR or P-value. A user-defined P-value threshold can be added at _GAPIT_p_value_threshold_ while _GAPIT_p_value_fdr_threshold_ is left blank. If a FDR cutoff is desired, a user-defined FDR threshold can be added at _GAPIT_p_value_fdr_threshold_ while _GAPIT_p_value_threshold_ is left blank. To filter by a Bonferroni cutoff, simply take the desired P-value threshold and divide it by the total number of SNPs. Put this calculated number (Bonferroni corrected P-value threshold) under _GAPIT_p_value_threshold_.     
+     
+Gallery of GWAS input parameters in GAPIT:   
 <table>
 <tr>
 <th>Parameter</th>
