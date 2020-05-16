@@ -282,9 +282,4 @@ This section holds the output directory where all the output files will go when 
 ## Side Notes
 
 1. It is always a good idea to read the user manual. The user manual is written in a more detail form, and it can gives users more explanation and guidance.   
-2. kk   
-3. vv   
-4. xx   
-
-
-
+2. In the yaml file, it is a practice to use absolute path, and it is recommended by the developer of this project. Using relative path is not entirely bad, just that users have to understand which directory the relative path is relative to.   
