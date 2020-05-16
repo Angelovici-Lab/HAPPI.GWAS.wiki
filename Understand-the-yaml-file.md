@@ -273,8 +273,12 @@ If users are planning to use the _searchGenes_ argument which depends on the _GA
 ### Output Directory
 
 This section holds the output directory where all the output files will go when the tool is running. This section is definitely required to be completed in order for HAPPI GWAS to run.   
-
-
+   
+   
+---
+---
+   
+   
 ## Side Notes
 
 1. It is always a good idea to read the user manual. The user manual is written in a more detail form, and it can gives users more explanation and guidance.   
