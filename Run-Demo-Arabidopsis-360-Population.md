@@ -25,4 +25,20 @@ In this tutorial, we will be using raw data  (i.e. the “BLUP or BLUE” sectio
 ----> d. Edit the “Match Gene Start and Stop” section. Ensure the path at line “GFF_file_path” is correct. We will be using Chr[1-5].txt files.   
 ----> e. Edit the “Output Directory” section. Ensure the path on line “output” is correct.   
 
-Below is the example Arabidopsis360.yaml file.
+** Please refer to the user manual for the example Arabidopsis360.yaml file.
+
+Step 2: Run HAPPI GWAS using the following command:
+
+```{r}
+Rscript HAPPI_GWAS.R -generateBLUP -GAPIT -extractHaplotype -searchGenes Arabidopsis360.yaml
+```
+
+Note how the generateBLUP option is used. Therefore, Line and population are fit as random effects in the model. The BLUP or BLUE section in the Arabidopsis360.yaml is blank.
+
+Step 3: Access output data at the following:
+
+```{r}
+cd < user-defined output path found in the Output Directory section of the YAML file >
+```
+
+
