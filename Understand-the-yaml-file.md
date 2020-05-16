@@ -120,35 +120,148 @@ The value of _GAPIT_model_ is passed into GAPIT3 directly as well. The only diff
 
 _GAPIT_p_value_threshold_ and _GAPIT_p_value_fdr_threshold_ can filter significant SNPs based on FDR or P-value. A user-defined P-value threshold can be added at _GAPIT_p_value_threshold_ while _GAPIT_p_value_fdr_threshold_ is left blank. If a FDR cutoff is desired, a user-defined FDR threshold can be added at _GAPIT_p_value_fdr_threshold_ while _GAPIT_p_value_threshold_ is left blank. To filter by a Bonferroni cutoff, simply take the desired P-value threshold and divide it by the total number of SNPs. Put this calculated number (Bonferroni corrected P-value threshold) under _GAPIT_p_value_threshold_.
 
-Parameter	Default	Option	Description
-GAPIT_kinship_matrix	NULL	User	Kinship matrix
-GAPIT_covariates	NULL	User	Covariate Variables
-GAPIT_hapmap	NULL	User	Genotype data in Hapmap format
-GAPIT_genotype_data_numeric	NULL	User	Genotype data in numeric format
-GAPIT_genotype_map_numeric	NULL	User	Genotype Map file in Hapmap format
-GAPIT_hapmap_file_extension	hmp.txt	User	File extension for Hapmap file
-GAPIT_genotype_data_numeric_file_extension	NULL	User	File extension for genotype data in numeric format
-GAPIT_genotype_map_numeric_file_extension	NULL	User	File extension for genotype data in Hapmap format
-GAPIT_hapmap_filename	NULL	User	File name for genotype data in Hapmap format
-GAPIT_genotype_data_numeric_filename	NULL	User	File name for genotype data in numeric format
-GAPIT_genotype_file_path	./Demo/	User	Path to genotype file
-GAPIT_genotype_file_named_sequentially_from	1	User	Starting number of sequentially named genotype files
-GAPIT_genotype_file_named_sequentially_to	10	User	Ending number of sequentially named genotype files
-GAPIT_model	MLM	GLM
-MLM
-MLMM
-SUPER
-FarmCPU	GWAS model
-GAPIT_SNP_MAF	0.05	>0 and <1	Minor allele frequency to filter SNPs
-GAPIT_PCA_total	0	>0	Number of PC’s as covariates
-GAPIT_Model_selection	TRUE	TRUE/FALSE	Forward model selection is done using Bayesian information criterion (BIC) to determine optimal PC/Covariables.
-GAPIT_SNP_test	TRUE	TRUE/FALSE	Perform SNP testing
-GAPIT_file_output	TRUE	TRUE/FALSE	Provides automatic GAPIT output files
-GAPIT_p_value_threshold	NULL	>0 and <1	P-value threshold used to filter significant SNPs
-GAPIT_p_value_fdr_threshold	0.05	>0 and <1	FDR threshold used to filter significant SNPs
-GAPIT_LD_number	100000	>1	Range (in bp) around significant SNP for LD analysis
 
 
+<table>
+<tr>
+<th>Parameter</th>
+<th>Default</th>
+<th>Option</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>GAPIT_kinship_matrix</td>
+<td>NULL</td>
+<td>User</td>
+<td>Kinship matrix</td>
+</tr>
+<tr>
+<td>GAPIT_covariates</td>
+<td>NULL</td>
+<td>User</td>
+<td>Covariate Variables</td>
+</tr>
+<tr>
+<td>GAPIT_hapmap</td>
+<td>NULL</td>
+<td>User</td>
+<td>Genotype data in Hapmap format</td>
+</tr>
+<tr>
+<td>GAPIT_genotype_data_numeric</td>
+<td>NULL</td>
+<td>User</td>
+<td>Genotype data in numeric format</td>
+</tr>
+<tr>
+<td>GAPIT_genotype_map_numeric</td>
+<td>NULL</td>
+<td>User</td>
+<td>Genotype Map file in Hapmap format</td>
+</tr>
+<tr>
+<td>GAPIT_hapmap_file_extension</td>
+<td>hmp.txt</td>
+<td>User</td>
+<td>File extension for Hapmap file</td>
+</tr>
+<tr>
+<td>GAPIT_genotype_data_numeric_file_extension</td>
+<td>NULL</td>
+<td>User</td>
+<td>File extension for genotype data in numeric format</td>
+</tr>
+<tr>
+<td>GAPIT_genotype_map_numeric_file_extension</td>
+<td>NULL</td>
+<td>User</td>
+<td>File extension for genotype data in Hapmap format</td>
+</tr>
+<tr>
+<td>GAPIT_hapmap_filename</td>
+<td>NULL</td>
+<td>User</td>
+<td>File name for genotype data in Hapmap format</td>
+</tr>
+<tr>
+<td>GAPIT_genotype_data_numeric_filename</td>
+<td>NULL</td>
+<td>User</td>
+<td>File name for genotype data in numeric format</td>
+</tr>
+<tr>
+<td>GAPIT_genotype_file_path</td>
+<td>./Demo/</td>
+<td>User</td>
+<td>Path to genotype file</td>
+</tr>
+<tr>
+<td>GAPIT_genotype_file_named_sequentially_from</td>
+<td>1</td>
+<td>User</td>
+<td>Starting number of sequentially named genotype files</td>
+</tr>
+<tr>
+<td>GAPIT_genotype_file_named_sequentially_to</td>
+<td>10</td>
+<td>User</td>
+<td>Ending number of sequentially named genotype files</td>
+</tr>
+<tr>
+<td>GAPIT_model</td>
+<td>MLM</td>
+<td>GLM/MLM/MLMM/SUPER/FarmCPU</td>
+<td>GWAS model</td>
+</tr>
+<tr>
+<td>GAPIT_SNP_MAF</td>
+<td>0.05</td>
+<td>>0 and <1</td>
+<td>Minor allele frequency to filter SNPs</td>
+</tr>
+<tr>
+<td>GAPIT_PCA_total</td>
+<td>0</td>
+<td>>0</td>
+<td>Number of PC’s as covariates</td>
+</tr>
+<tr>
+<td>GAPIT_Model_selection</td>
+<td>TRUE</td>
+<td>TRUE/FALSE</td>
+<td>Forward model selection is done using Bayesian information criterion (BIC) to determine optimal PC/Covariables.</td>
+</tr>
+<tr>
+<td>GAPIT_SNP_test</td>
+<td>TRUE</td>
+<td>TRUE/FALSE</td>
+<td>Perform SNP testing</td>
+</tr>
+<tr>
+<td>GAPIT_file_output</td>
+<td>TRUE</td>
+<td>TRUE/FALSE</td>
+<td>Provides automatic GAPIT output files</td>
+</tr>
+<tr>
+<td>GAPIT_p_value_threshold</td>
+<td>NULL</td>
+<td>>0 and <1</td>
+<td>P-value threshold used to filter significant SNPs</td>
+</tr>
+<tr>
+<td>GAPIT_p_value_fdr_threshold</td>
+<td>0.05</td>
+<td>>0 and <1</td>
+<td>FDR threshold used to filter significant SNPs</td>
+</tr>
+<tr>
+<td>GAPIT_LD_number</td>
+<td>100000</td>
+<td>>1</td>
+<td>Range (in bp) around significant SNP for LD analysis</td>
+</tr>
+</table>
 
 
 
