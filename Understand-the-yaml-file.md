@@ -110,5 +110,16 @@ start_column: 5
 
 ### BLUP or BLUE
 
+If users are planning to use the _GAPIT_ argument to run different models such as GLM, MLM, and FarmCPU, they must fill in this section and keep the _raw_data_ field in the Raw Data section empty. The _by_column_ in this section takes in the index number of the variable column, and the _start_column_ in this section is for the index number of the starting traits in your dataset. Users can refer to Demo_GLM.yaml for this section. 
+
+### GAPIT3
+
+In this section, values of _GAPIT_kinship_matrix, GAPIT_covariates, GAPIT_hapmap, GAPIT_genotype_data_numeric, GAPIT_genotype_map_numeric, GAPIT_hapmap_file_extension, GAPIT_genotype_data_numeric_file_extension, GAPIT_genotype_map_numeric_file_extension, GAPIT_hapmap_filename, GAPIT_genotype_data_numeric_filename, GAPIT_genotype_map_numeric_filename, GAPIT_genotype_file_path, GAPIT_genotype_file_named_sequentially_from, GAPIT_genotype_file_named_sequentially_to_ are passed directly to the GAPIT3 package. In the Demo_GLM.yaml, the reference files used to run GLM model are in hapmap format and splitted into chunks. Therefore, _GAPIT_hapmap_file_extension, GAPIT_hapmap_filename, GAPIT_genotype_file_path, GAPIT_genotype_file_named_sequentially_from, GAPIT_genotype_file_named_sequentially_to_ were filled. If users plan to use reference file that is in hapmap format and not splitted into chunks, they need put a file path of the reference file to _GAPIT_hapmap_. On the other hand, if reference files used are genotype data and genotype map splitted into chunks, _GAPIT_genotype_data_numeric_file_extension, GAPIT_genotype_map_numeric_file_extension, GAPIT_genotype_data_numeric_filename, GAPIT_genotype_map_numeric_filename, GAPIT_genotype_file_path, GAPIT_genotype_file_named_sequentially_from, GAPIT_genotype_file_named_sequentially_to_ need to be filled. If reference files used are genotype data and genotype map not splitted into chunks, only _GAPIT_genotype_data_numeric, GAPIT_genotype_map_numeric_ need to be filled.   
+
+The _GAPIT_model_
+
+
+
+
 
 
