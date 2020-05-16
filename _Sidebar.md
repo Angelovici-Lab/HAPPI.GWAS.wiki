@@ -1,3 +1,4 @@
 # HAPPI GWAS
 ### [Description](Home)
-### [Installation](Getting-Started)   
+### [Getting Started](Getting-Started)   
+### [Understand The Yaml File](Understand-The-Yaml-File)   
