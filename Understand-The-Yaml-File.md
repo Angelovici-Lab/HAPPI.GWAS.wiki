@@ -281,5 +281,5 @@ This section holds the output directory where all the output files will go when 
    
 ## Side Notes
 
-1. It is always a good idea to read the user manual. The user manual is written in a more detail form, and it can gives users more explanation and guidance.   
-2. In the yaml file, it is a practice to use absolute path, and it is recommended by the developer of this project. Using relative path is not entirely bad, just that users have to understand which directory the relative path is relative to.   
+1. Users are recommended to read the user manual before using HAPPI GWAS. The user manual is written in a more detailed form and provides users additional explanation and guidance.   
+2. In the yaml file, it is recommended by the developer of this project to use the absolute path. Using a relative path will work, but is discouraged.  
